@@ -1,8 +1,13 @@
+
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Nandhakumar%20V&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=32&desc=Full%20Stack%20Developer%20%7C%20React.js%20%7C%20Java%20%7C%20Spring%20Boot&descAlignY=62&descSize=16" width="100%"/>
 
 <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=700&size=28&duration=3000&pause=1000&color=70A5FD&center=true&vCenter=true&width=750&lines=Full+Stack+Developer+%7C+React.js+%26+Java;Building+Responsive%2C+Component-Based+UIs;REST+API+Integration+with+Spring+Boot;Chennai%2C+India" alt="Typing SVG" />
+
+<a href="https://snapnest-nandha.vercel.app">
+  <img src="https://img.shields.io/badge/🌐_View_My_Portfolio-Visit_Now-2ea44f?style=for-the-badge" />
+</a>
 
 </div>
 
@@ -16,6 +21,7 @@ const nandhakumar = {
     location: "Chennai, India",
     degree: "BCA @ Agurchand Manmull Jain College (81%)",
     role: "Full Stack Developer",
+    portfolio: "https://snapnest-nandha.vercel.app",
 
     stack: {
         languages: ["HTML5", "CSS3", "JavaScript (ES6+)", "Java"],
@@ -115,9 +121,9 @@ console.log(nandhakumar.motto());
 
 | Project | Stack | Highlights |
 |---|---|---|
-| [**Instagram Clone**](https://github.com/Nandhakumar-007/instagram-clone) | React.js, Java, Spring Boot, MySQL, REST API | Full stack social media app with user auth, image posts, likes & comments; Spring Boot REST backend with MySQL persistence; responsive React frontend consuming the API |
-| [**React E-Commerce Application**](https://github.com/Nandhakumar-007/ecommerce-app) | React.js, JavaScript, React Router, CSS, Git | Fully responsive e-commerce app with cart management (add/remove/update) & multi-page navigation; integrated FakeStore REST API for real-time product data; reusable product & cart components |
-| [**Movie Discovery Web Application**](https://github.com/Nandhakumar-007/movie_portal) | HTML5, CSS3, JavaScript | Responsive movie browsing platform with 20+ listings, dynamic filtering, and interactive UI built with vanilla JS — no external frameworks |
+| [**Instagram Clone**](https://github.com/Nandhakumar-007/instagram-clone) | React.js, Java, Spring Boot, MySQL, REST API | Full-stack social media application featuring user authentication, image posts, user profiles, likes, comments, messaging, stories and reels; Spring Boot REST APIs with MySQL persistence and responsive React frontend. |
+| [**React E-Commerce Application**](https://github.com/Nandhakumar-007/ecommerce-app) | React.js, JavaScript, React Router, CSS, Git | Responsive e-commerce application featuring product browsing, filtering, cart management, add/remove/update functionality, multi-page navigation and FakeStore API integration using reusable React components. |
+| [**Movie Discovery Web Application**](https://github.com/Nandhakumar-007/movie_portal) | HTML5, CSS3, JavaScript | Responsive movie discovery platform featuring 20+ movie listings, dynamic filtering, interactive browsing and mobile-friendly layouts built using vanilla JavaScript without external frameworks. |
 
 </div>
 
@@ -148,7 +154,7 @@ console.log(nandhakumar.motto());
 
 ## 📚 Currently Learning
 
-```
+```text
 🧱 TypeScript        → Static typing, interfaces, generics
 ⚛️ Advanced React     → Hooks patterns, Context API, performance optimization
 🖥️ Node.js            → REST API design, Express fundamentals
@@ -159,6 +165,7 @@ console.log(nandhakumar.motto());
 
 <div align="center">
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit_My_Website-2ea44f?style=flat-square&logo=googlechrome&logoColor=white)](https://snapnest-nandha.vercel.app)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/nandhakumar-v-39880a417)
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:nandhakumarvenkatesan007@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Nandhakumar-007)
