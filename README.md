@@ -166,7 +166,7 @@ console.log(nandhakumar.motto());
 <div align="center">
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-Visit_My_Website-2ea44f?style=flat-square&logo=googlechrome&logoColor=white)](https://nandhakumar-007.github.io/Nandhakumar_Portfolio/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](www.linkedin.com/in/nandha007)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nandha007/)
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:nandhakumarvenkatesan007@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Nandhakumar-007)
 
