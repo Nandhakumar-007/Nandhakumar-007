@@ -5,7 +5,7 @@
 
 <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=700&size=28&duration=3000&pause=1000&color=70A5FD&center=true&vCenter=true&width=750&lines=Full+Stack+Developer+%7C+React.js+%26+Java;Building+Responsive%2C+Component-Based+UIs;REST+API+Integration+with+Spring+Boot;Chennai%2C+India" alt="Typing SVG" />
 
-<a href="https://snapnest-nandha.vercel.app">
+<a href="https://nandhakumar-007.github.io/Nandhakumar_Portfolio/">
   <img src="https://img.shields.io/badge/🌐_View_My_Portfolio-Visit_Now-2ea44f?style=for-the-badge" />
 </a>
 
@@ -127,7 +127,7 @@ console.log(nandhakumar.motto());
 
 </div>
 
-**🔗 Live Demos:** [Instagram Clone](https://instagram-clone-ashen-eight.vercel.app/) • [Ecommerce App](https://nandhakumar-007.github.io/ecommerce-app) • [Movie Portal](https://nandhakumar-007.github.io/movie_portal)
+**🔗 Live Demos:** [Instagram Clone](https://snapnest-nandha.vercel.app/) • [Ecommerce App](https://nandhakumar-007.github.io/ecommerce-app) • [Movie Portal](https://nandhakumar-007.github.io/movie_portal)
 
 ## 🏅 Achievements
 
@@ -165,8 +165,8 @@ console.log(nandhakumar.motto());
 
 <div align="center">
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit_My_Website-2ea44f?style=flat-square&logo=googlechrome&logoColor=white)](https://snapnest-nandha.vercel.app)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/nandhakumar-v-39880a417)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit_My_Website-2ea44f?style=flat-square&logo=googlechrome&logoColor=white)](https://nandhakumar-007.github.io/Nandhakumar_Portfolio/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](www.linkedin.com/in/nandha007)
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:nandhakumarvenkatesan007@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Nandhakumar-007)
 
